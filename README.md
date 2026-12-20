@@ -1,6 +1,8 @@
 <div align="center">
 
-# LocaLeJEPA: Local Regularizers for Joint-Embedding Predictive Architectures
+# LocaLeJEPA: Maximum Entropy Representations under Geometric Priors
+
+**🎉 Accepted at ICLR 2027 (main conference)**
 
 [Kartik Tandon](https://scholar.google.com/citations?user=Jxj7usMAAAAJ)<sup>1,‡</sup>,
 [Alessio Borgi](https://scholar.google.com/citations?hl=it&user=Ds4ktdkAAAAJ)<sup>2,7,‡</sup>,
@@ -23,6 +25,12 @@
 </div>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2610.28458">
+    <img src="https://img.shields.io/badge/ICLR%202027-Main%20Conference-8C1B13" alt="ICLR 2027 Main Conference" style="height: 25px; margin-right: 5px;">
+  </a>
+  <a href="https://arxiv.org/abs/2610.28458">
+    <img src="https://img.shields.io/badge/arXiv-2610.28458-B31B1B?logo=arxiv&logoColor=white" alt="arXiv 2610.28458" style="height: 25px; margin-right: 5px;">
+  </a>
   <a href="https://arxiv.org/abs/2511.08544">
     <img src="https://img.shields.io/badge/Builds%20on-LeJEPA-orange" alt="LeJEPA" style="height: 25px; margin-right: 5px;">
   </a>
@@ -42,7 +50,6 @@
     <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License" style="height: 25px;">
   </a>
   <!-- Add once available:
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-orange" alt="arXiv" style="height: 25px;"></a>
   <a href="https://openreview.net/forum?id=XXXX"><img src="https://img.shields.io/badge/OpenReview-Paper-8C1B13" alt="OpenReview" style="height: 25px;"></a>
   -->
 </p>
@@ -392,13 +399,20 @@ MINIMAL.md                    the ten-minute walkthrough
 
 ## Citation
 
+LocaLeJEPA has been accepted at the main conference of ICLR 2027; the paper is available on
+[arXiv](https://arxiv.org/abs/2610.28458). If you use this work, please cite:
+
 ```bibtex
-@article{tandon2026localejepa,
-  title={LocaLeJEPA: Local Regularizers for Joint-Embedding Predictive Architectures},
+@inproceedings{tandon2027localejepa,
+  title={{LocaLeJEPA}: Maximum Entropy Representations under Geometric Priors},
   author={Kartik Tandon and Alessio Borgi and Pavel Snopov and In\'{e}s Garc\'{i}a-Redondo and
           Davide D'Ascenzo and Sebastiano Cultrera di Montesano and Fabrizio Silvestri and
           Pietro Li\`{o} and Francesca Dominici and Randall Balestriero and Claudio Battiloro},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  eprint={2610.28458},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2610.28458}
 }
 ```
 
